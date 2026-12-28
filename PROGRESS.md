@@ -7,3 +7,7 @@
 ## 2026-12-29: file name change
 
 - Learned: not
+
+## 2026-12-29: image-slider
+
+- Learned: i learn about using if else (control statement) and setInterval(function ,milisecond)
