@@ -11,3 +11,7 @@
 ## 2026-12-29: image-slider
 
 - Learned: i learn about using if else (control statement) and setInterval(function ,milisecond)
+
+## 2026-12-30: mouse intergration in slider
+
+- Learned: add mouse input on slider using clearInterval and onmouseenter and onmouseleave

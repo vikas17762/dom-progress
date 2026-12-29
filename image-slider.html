@@ -1,4 +1,4 @@
-<!doctype html>
+<!-- <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -103,6 +103,141 @@
         img[index].style.display = "block";
       }
       setInterval(right, 2000);
+    </script>
+  </body>
+</html> -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mouse</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+      }
+      body {
+        background-color: white;
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .main {
+        height: 75%;
+        width: 75%;
+        position: relative;
+      }
+      .images {
+        height: 100%;
+        width: 100%;
+      }
+      .images img {
+        border-radius: 5px;
+        height: 100%;
+        width: 100%;
+        display: none;
+        box-shadow: 10px 10px 20px rgb(21, 0, 0);
+      }
+      .images img:hover {
+        scale: 1.05;
+      }
+      .images img:first-child {
+        display: block;
+      }
+      button {
+        position: absolute;
+        top: 45%;
+        background-color: rgb(21, 0, 0);
+        color: bisque;
+        border-radius: 5px;
+        border: 1px solid rgb(21, 0, 0);
+        box-shadow: 5px 5px 10px rgb(21, 0, 0);
+        font-size: 30px;
+      }
+      button:hover {
+        background-color: rgb(33, 2, 2);
+        box-shadow: 5px 5px 10px rgb(33, 2, 2);
+        scale: 1.05;
+        cursor: pointer;
+      }
+      #btnleft {
+        left: -100px;
+      }
+      #btnright {
+        right: -100px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div
+        class="images"
+        onmouseenter="playPause('pause')"
+        onmouseleave="playPause('play')"
+      >
+        <img src="Screenshot (49).png" alt="" /><img
+          src="Screenshot (50).png"
+          alt=""
+        /><img src="Screenshot (51).png" alt="" /><img
+          src="Screenshot (53).png"
+          alt=""
+        /><img src="Screenshot (54).png" alt="" />
+      </div>
+      <button id="btnleft" onclick="left()">
+        <i class="ri-arrow-left-s-line"></i>
+      </button>
+      <button id="btnright" onclick="right()">
+        <i class="ri-arrow-right-s-line"></i>
+      </button>
+    </div>
+    <script>
+      let img = document.querySelectorAll(".main .images img");
+      let index = 0;
+      let time;
+      let ispause = false;
+      function right() {
+        img[index].style.display = "none";
+        if (index < img.length - 1) {
+          index++;
+        } else {
+          index = 0;
+        }
+        img[index].style.display = "block";
+      }
+      function left() {
+        img[index].style.display = "none";
+        if (index === 0) {
+          index = img.length - 1;
+        } else {
+          index--;
+        }
+        img[index].style.display = "block";
+      }
+
+      function slider() {
+        clearInterval(time);
+        if (!ispause) {
+          time = setInterval(right, 2000);
+        }
+      }
+
+      function playPause(option) {
+        if (option === "pause") {
+          ispause = true;
+          clearInterval(time);
+        } else {
+          ispause = false;
+          slider();
+        }
+      }
+      slider();
     </script>
   </body>
 </html>
