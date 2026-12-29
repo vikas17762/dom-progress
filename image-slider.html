@@ -107,7 +107,7 @@
   </body>
 </html> -->
 
-<!doctype html>
+<!-- <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -238,6 +238,104 @@
         }
       }
       slider();
+    </script>
+  </body>
+</html> -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mouse input</title>
+    <style>
+      * {
+        margin: 0;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        margin-top: 100px;
+      }
+      .mouse {
+        height: 200px;
+        width: 200px;
+        text-align: center;
+        background-color: green;
+        border: 1px solid red;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="mouse" onmousedown="fun1(this)"><p>mouse1</p></div>
+      <div class="mouse" onmouseup="fun2(this)"><p>mouse2</p></div>
+      <div class="mouse" onmouseenter="fun3(this)"><p>mouse3</p></div>
+      <div class="mouse" onmouseleave="fun4(this)"><p>mouse4</p></div>
+      <div class="mouse" onmousemove="fun5(this)"><p>mouse5</p></div>
+      <div class="mouse" onmouseout="fun6(this)"><p>mouse6</p></div>
+      <div class="mouse" onmouseover="fun7(this)"><p>mouse7</p></div>
+      <div class="mouse" onmousewheel="fun8(this)"><p>mouse8</p></div>
+    </div>
+    <script>
+      function fun1(main) {
+        main.style.backgroundColor = "gray";
+        main.style.color = "black";
+        main.innerHTML = "On Mouse down Event";
+        console.log("On Mouse Over down is Called");
+      }
+
+      function fun2(main) {
+        main.style.backgroundColor = "blue";
+        main.style.color = "black";
+        main.innerHTML = "On Mouse up Event";
+        console.log("On Mouse Over up is Called");
+      }
+      function fun3(main) {
+        main.style.backgroundColor = "red";
+        main.style.color = "black";
+        main.innerHTML = "On Mouse enter Event";
+        console.log("On Mouse Over enter is Called");
+      }
+      function fun4(main) {
+        main.style.backgroundColor = "yellow";
+        main.style.color = "black";
+        main.innerHTML = "On Mouse leave Event";
+        console.log("On Mouse Over leave is Called");
+      }
+
+      function fun5(main) {
+        main.style.backgroundColor = "orange";
+        main.style.color = "black";
+        main.innerHTML = "On Mouse move Event";
+        console.log("On Mouse Over move is Called");
+      }
+      function fun6(main) {
+        main.style.backgroundColor = "pink";
+        main.style.color = "black";
+        main.innerHTML = "On Mouse out Event";
+        console.log("On Mouse Over out is Called");
+      }
+
+      function fun7(main) {
+        main.style.backgroundColor = "brown";
+        main.style.color = "black";
+        main.innerHTML = "On Mouse over Event";
+        console.log("On Mouse Over over is Called");
+      }
+      function fun8(main) {
+        main.style.backgroundColor = "aqua";
+        main.style.color = "black";
+        main.innerHTML = "On Mouse wheel Event";
+        console.log("On Mouse Over wheel is Called");
+      }
     </script>
   </body>
 </html>

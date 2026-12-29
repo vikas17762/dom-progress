@@ -15,3 +15,8 @@
 ## 2026-12-30: mouse intergration in slider
 
 - Learned: add mouse input on slider using clearInterval and onmouseenter and onmouseleave
+
+## 2026-12-30: mouse controler onmousedown
+
+- Learned: onmouseup
+- Doubt: onmouseenter
