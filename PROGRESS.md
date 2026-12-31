@@ -20,3 +20,7 @@
 
 - Learned: onmouseup
 - Doubt: onmouseenter
+
+## 2026-12-31: calculater making
+
+- Learned: i learn many thing of dom

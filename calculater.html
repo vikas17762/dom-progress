@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculater</title>
+    <link rel="stylesheet" href="calculater.css" />
+  </head>
+  <body>
+    <div class="main" id="main">
+      <h2 id="heading">Calculater</h2>
+      <form action="" id="form">
+        <section>
+          <label for="first-value" id="first">First Value</label>
+          <input type="number" id="first-value" placeholder="Enter" />
+        </section>
+
+        <section>
+          <label for="second-value" id="second">Second Value</label>
+          <input type="number" id="second-value" placeholder="Enter" />
+        </section>
+
+        <section id="section-op">
+          <label for="operation" id="operation">Operation</label>
+          <input
+            type="text"
+            id="operation-value"
+            placeholder="(*, /, -, +, %, **)"
+          />
+        </section>
+
+        <section id="section-time" style="display: none;">
+          <label for="time" id="time">Time</label>
+          <input type="number" id="time-value" placeholder="Enter Time in YEAR" />
+        </section>
+        <button type="button" id="calculate-btn" onclick="calculate()">
+          Result
+        </button>
+      </form>
+    </div>
+    <div class="cals">
+      <button id="normal-cal">Calculater</button>
+      <button id="discount-cal">Discount</button>
+      <button id="gst-cal">GST</button>
+      <button id="interst-cal">interst</button>
+    </div>
+    <ul id="histry"></ul>
+    <script src="calculator.js"></script>
+  </body>
+</html>
